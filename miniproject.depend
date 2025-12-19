@@ -1,0 +1,9 @@
+# depslib dependency file v1.0
+1765292484 source:c:\users\dell\desktop\mini projet algoo\miniproject\main.c
+	<stdio.h>
+	<stdlib.h>
+	"../../bib/ourlib.h"
+
+1765290822 c:\users\dell\desktop\bib\ourlib.h
+	<stdbool.h>
+
